@@ -1,7 +1,7 @@
 # ANKUR
 Data Analyst
 
-A detail-oriented analyst focused on supporting financial decision-making and operational efficiency. Skilled in data extraction, processing, and visual storytelling using Python, SQL, and Power BI. Dedicated to transforming complex datasets into actionable business metrics while strictly prioritizing data security, user privacy, and regulatory compliance.
+An analyst focused on supporting retail banking financial decisions and operational efficiency. Skilled in data extraction, processing, and visual storytelling using Python, SQL, and Power BI. Dedicated to transforming complex datasets into actionable metrics while strictly prioritizing data security, user privacy, and regulatory compliance.
 
 ---
 
