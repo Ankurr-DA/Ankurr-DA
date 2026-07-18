@@ -18,3 +18,4 @@ An analyst focused on supporting retail banking financial decisions and operatio
 ## 📫 Contact
 *   **Email:** ankurrnandlal@gmail.com
 *   **Phone No:** 9013367077
+*   **LinkedIn:** https://www.linkedin.com/in/ankur-da
