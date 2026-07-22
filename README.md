@@ -11,7 +11,7 @@ An analyst focused on supporting retail banking financial decisions and operatio
 | :--- | :--- |
 | **Data Querying & Databases** | SQL |
 | **Programming & Processing** | Python, Pandas, NumPy |
-| **Data Visualization** | Tableau, Matplotlib, Microsoft Excel |
+| **Data Visualization** | Tableau, Microsoft Excel |
 
 ---
 
